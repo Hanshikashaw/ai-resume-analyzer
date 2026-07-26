@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Resume Report | ResumeAI</title>
+
+    <link
+        rel="stylesheet"
+        href="css/report.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+</head>
+
+
+<body>
+
+<div class="container">
+
+   
+
+    <aside class="sidebar">
+
+        <h2>ResumeAI</h2>
+
+        <ul>
+
+            <li id="dashboardButton">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li class="active" id="historyButton">
+                <i class="fa-solid fa-file-lines"></i>
+                Report History
+            </li>
+
+            <li id="profileButton">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </li>
+
+            <li id="logoutButton">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    
+    <main class="main">
+
+        <div class="header">
+
+            <div>
+
+                <h1>Resume Analysis Report</h1>
+
+                <p id="reportFileName">
+                    AI-generated feedback for your resume
+                </p>
+
+            </div>
+
+            <button
+                class="download-btn"
+                id="downloadButton"
+            >
+                <i class="fa-solid fa-download"></i>
+                Save as PDF
+            </button>
+
+        </div>
+
+
+        
+        <section class="score-section">
+
+            <div class="score-card">
+
+                <div class="circle">
+
+                    <span id="atsScore">
+                        0%
+                    </span>
+
+                </div>
+
+                <h2>ATS Score</h2>
+
+                <p id="scoreMessage">
+                    Loading your score...
+                </p>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <h2>Resume Summary</h2>
+
+                <p id="resumeSummary">
+                    Loading your resume summary...
+                </p>
+
+            </div>
+
+        </section>
+
+
+        
+
+        <section class="analysis-grid">
+
+            <div class="box">
+
+                <h2>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Strengths
+                </h2>
+
+                <ul id="strengthList">
+
+                    <li>Loading strengths...</li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="box">
+
+                <h2>
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    Areas to Improve
+                </h2>
+
+                <ul id="improvementList">
+
+                    <li>Loading suggestions...</li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        
+
+        <section class="skills-box">
+
+            <h2>Recommended Keywords</h2>
+
+            <div
+                class="skills"
+                id="keywordContainer"
+            >
+
+                <span>Loading...</span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="js/report.js"></script>
+
+</body>
+
+</html>

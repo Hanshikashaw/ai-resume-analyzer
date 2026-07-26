@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Report History | ResumeAI</title>
+
+    <link
+        rel="stylesheet"
+        href="css/dashboard.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+</head>
+
+
+<body>
+
+<div class="container">
+
+    
+
+    <aside class="sidebar">
+
+        <h2>ResumeAI</h2>
+
+        <ul>
+
+            <li id="dashboardButton">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li class="active">
+                <i class="fa-solid fa-file-lines"></i>
+                Report History
+            </li>
+
+            <li id="profileButton">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </li>
+
+            <li id="logoutButton">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>Report History</h1>
+
+                <p>
+                    View all your previously analyzed resumes
+                </p>
+
+            </div>
+
+            <div class="profile">
+
+                <i class="fa-solid fa-file-circle-check"></i>
+
+            </div>
+
+        </header>
+
+
+        
+
+        <section class="reports">
+
+            <h2>All Reports</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Resume</th>
+                        <th>ATS Score</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="allReportsBody">
+
+                    <tr>
+                        <td colspan="5">
+                            Loading reports...
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="js/report-history.js"></script>
+
+</body>
+
+</html>

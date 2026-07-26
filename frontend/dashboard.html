@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | ResumeAI</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>ResumeAI</h2>
+          <ul>
+            <li class="active" id="dashboardMenuButton">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li id="reportsMenuButton">
+                <i class="fa-solid fa-file-lines"></i>
+                Report History
+            </li>
+
+            <li id="profileMenuButton">
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </li>
+
+
+            <li id="logoutButton">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </li>
+         </ul>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+             <div>
+                <h1 id="welcomeMessage">Welcome Back 👋</h1>
+                <p>Ready to analyze your next resume?</p>
+            </div>
+
+            <div class="profile">
+              <i class="fa-solid fa-user-circle"></i>
+            </div>
+    </header>
+
+        
+
+        <section class="stats">
+
+            <div class="card">
+               <i class="fa-solid fa-file"></i>
+               <h2 id="resumeCount">0</h2>
+               <p>Resumes Uploaded</p>
+            </div>
+
+            <div class="card">
+               <i class="fa-solid fa-chart-line"></i>
+               <h2 id="averageScore">0</h2>
+               <p>Average ATS Score</p>
+            </div>
+
+            <div class="card">
+               <i class="fa-solid fa-clock-rotate-left"></i>
+               <h2 id="reportCount">0</h2>
+               <p>Reports Generated</p>
+            </div>
+
+        </section>
+
+        
+
+        <section class="upload-section">
+
+            <h2>Upload Resume</h2>
+
+            <div class="upload-box" id="uploadBox">
+               <i class="fa-solid fa-cloud-arrow-up"  id="uploadIcon"></i>
+               <p id="fileMessage">Drag & Drop Resume Here</p>
+               <span>or</span>
+               <input type="file" id="resume" accept=".pdf,.docx">
+               <button  type="button"
+                        id="analyzeButton">
+
+                    Analyze Resume
+
+                </button>
+
+            </div>
+
+        </section>
+
+        
+
+        <section class="reports" id="reportsSection">
+
+            <h2>Recent Reports</h2>
+
+            <table>
+                <thead>
+                   <tr>
+
+                        <th>Resume</th>
+
+                        <th>ATS Score</th>
+
+                        <th>Date</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+               <tbody id="recentReportsBody">
+
+    <tr>
+        <td colspan="4">
+            Loading reports...
+        </td>
+    </tr>
+
+</tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
